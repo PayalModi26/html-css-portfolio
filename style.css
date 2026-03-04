@@ -1,0 +1,77 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f5f7fb;
+color:#333;
+}
+
+.container{
+width:80%;
+margin:auto;
+padding:40px 0;
+}
+
+header{
+background:#1f2937;
+color:white;
+text-align:center;
+padding:40px 0;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+.about{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:200px;
+border-radius:50%;
+}
+
+.skills{
+background:white;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.skill-grid div{
+background:#eef2ff;
+padding:20px;
+border-radius:10px;
+}
+
+.projects{
+background:#f9fafb;
+}
+
+.project-card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-left:5px solid #3b82f6;
+}
+
+.education ul{
+list-style:square;
+}
+
+.contact{
+background:white;
+}
+
+footer{
+text-align:center;
+background:#1f2937;
+color:white;
+padding:20px;
+}
